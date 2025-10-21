@@ -49,7 +49,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### Admin Events List
+### Admin Events 
 > Displays all events with controls for managing event visibility and data exports.
 
 <p align="center">
@@ -58,7 +58,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### Admin Events (Alternate View)
+### Admin Events (Continuation)
 > Offers a compact view for quick event monitoring and analytics.
 
 <p align="center">
