@@ -72,7 +72,7 @@ The following user stories are derived from the initial project description. Eac
 
 ---
 
-### 🧮 Story Point Scale
+### Story Point Scale
 | Points | Effort Level |
 |---------|---------------|
 | 1–3 | Small (quick) |
@@ -81,7 +81,7 @@ The following user stories are derived from the initial project description. Eac
 
 ---
 
-### 🚩 Risk Levels
+### Risk Levels
 - **Low:** Straightforward functionality (list display, profile creation)
 - **Medium:** Requires database or network calls (Firebase integration)
 - **High:** Requires coordination, randomness, or admin logic (Lottery draw, QR integration)
