@@ -1,10 +1,10 @@
-## 🖼️ Figma UI Mockups
+## Figma UI Mockups
 
 Below are the key screens designed for the **Event Lottery System App**, showcasing both user and admin perspectives.
 
 ---
 
-### 🏠 Home Screen
+### Home Screen
 > Displays all available events with “Join Waiting List” and quick event previews.
 
 <p align="center">
@@ -13,7 +13,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 📄 Event Details Screen
+### Event Details Screen
 > Shows full event description, dates, location, poster, and registration status.
 
 <p align="center">
@@ -22,7 +22,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 🔔 Notification Screen
+### Notification Screen
 > Displays lottery outcomes and event-related notifications to users.
 
 <p align="center">
@@ -31,7 +31,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 🧑‍💼 Organizer Dashboard
+### Organizer Dashboard
 > Allows organizers to create, view, and manage events, and run lotteries.
 
 <p align="center">
@@ -40,7 +40,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 🛠️ Admin Edit Panel
+### Admin Edit Panel
 > Provides tools for editing event details, approving organizers, and moderating content.
 
 <p align="center">
@@ -49,7 +49,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 📊 Admin Events List
+### Admin Events List
 > Displays all events with controls for managing event visibility and data exports.
 
 <p align="center">
@@ -58,7 +58,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 📈 Admin Events (Alternate View)
+### Admin Events (Alternate View)
 > Offers a compact view for quick event monitoring and analytics.
 
 <p align="center">
