@@ -64,3 +64,20 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 <p align="center">
   <img width="700" alt="Admin Events Alternate View" src="https://github.com/user-attachments/assets/305046a5-f2d4-481a-b5ca-525b5ece8f8b" />
 </p>
+
+---
+
+### 🧑‍💼 Organizer Dashboard  
+> Provides organizers with a complete overview of all their created events, including tools to **create, edit, and manage** events, monitor **entrant lists**, **run lotteries**, and **export data**.  
+> The dashboard also displays real-time event statuses and quick navigation options for viewing enrolled users or sending notifications.
+
+<p align="center">
+  <img width="1242" height="830" alt="Organizer Dashboard" src="https://github.com/user-attachments/assets/e7c2f5d4-7a19-4b59-a315-150c3c6cfed1" />
+</p>
+
+---
+
+
+
+
+
