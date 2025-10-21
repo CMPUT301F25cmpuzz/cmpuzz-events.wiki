@@ -77,6 +77,18 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
+### Event Details Screen  
+> Allows entrants to **view complete event information**, including location, description, and entrant count.  
+> Users can **join or leave the waiting list**, **save** the event, or **generate a QR code** for sharing.  
+> The screen also provides quick access to event actions through a clean and minimal interface.
+
+<p align="center">
+  <img width="557" height="414" alt="EventScreen" src="https://github.com/user-attachments/assets/19556d3a-b88b-464a-b392-99254a0a6fbe" />
+</p>
+
+---
+
+
 
 
 
