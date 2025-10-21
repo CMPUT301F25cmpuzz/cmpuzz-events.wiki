@@ -31,8 +31,8 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### Organizer Dashboard
-> Allows organizers to create, view, and manage events, and run lotteries.
+### Admin Dashboard
+> Allows admin to create, view, and manage events, and run lotteries.
 
 <p align="center">
   <img width="850" alt="Organizer Dashboard" src="https://github.com/user-attachments/assets/3ee26ca0-3474-4675-bc5b-7d1c7c2c27a7" />
