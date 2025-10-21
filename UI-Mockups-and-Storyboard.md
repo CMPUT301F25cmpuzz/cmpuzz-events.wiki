@@ -67,7 +67,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### 🧑‍💼 Organizer Dashboard  
+### Organizer Dashboard  
 > Provides organizers with a complete overview of all their created events, including tools to **create, edit, and manage** events, monitor **entrant lists**, **run lotteries**, and **export data**.  
 > The dashboard also displays real-time event statuses and quick navigation options for viewing enrolled users or sending notifications.
 
