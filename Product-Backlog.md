@@ -86,5 +86,7 @@ The following user stories are derived from the initial project description. Eac
 - **Medium:** Requires database or network calls (Firebase integration)
 - **High:** Requires coordination, randomness, or admin logic (Lottery draw, QR integration)
 
+---
+
 ### Criteria For Completion:
 To determine whether or not we have a user story we ran the project code within android studio with test events premade to verify wether or not a user/organizer/admin can execute the definition of the user story. for example the user story "As an entrant, I want to join the waiting list for a specific event." Using our test events we verify that when the user clicks on the event's join waiting list button that the required information within firebase is updated showing that the user is within that event waitinglist.
