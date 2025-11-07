@@ -7,7 +7,7 @@ The following user stories are derived from the initial project description. Eac
 
 ## Entrant Stories
 
-| ID | User Story | Story Points | Risk | Estimated Finish | What it looks like |
+| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria |
 |----|-------------|--------------|-------|------------------|-----------------------------------------|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th | User is able to click "join waitlist" and is enrolled in waitlist List |  
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Due by Nov 7th | User is able to click "Leave waitlist" if he had joined the event previously |
@@ -33,27 +33,27 @@ The following user stories are derived from the initial project description. Eac
 
 ## Organizer Stories
 
-| ID | User Story | Story Points | Risk | Estimated Finish |
-|----|-------------|--------------|-------|------------------|
-| US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Due by Nov 7th |
-| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th | Due by Nov 7th |
-| US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Due by Nov 7th |
+| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | 
+|----|-------------|--------------|-------|------------------|-----------------------------------------|
+| US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Due by Nov 7th | Organizer can create event by navigating to "Create Event" via bottom NavBar. By clicking "Finish", a new event will be generated and available for users to join its waitlist |
+| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th | Due by Nov 7th | Organizer is able to 
+| US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Due by Nov 7th | Organizer clicks on event they created, clicks more details, and is able to see list of all entrants for that specific event |
 | US 02.02.02 | As an organizer, I want to view entrant locations on a map. | 8 | Low |
 | US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low |
-| US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Due by Nov 7th |
+| US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Due by Nov 7th | When creating an event, the organizer can toggle a field "Limit Entrants", and they are able to type on a EditText which will allow them to input the max number of entrants |
 | US 02.04.01 | As an organizer, I want to upload event posters. | 5 | Medium | 
 | US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | 
-| US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Due by Nov 7th |
-| US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Due by Nov 7th |
+| US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Due by Nov 7th | Organizer can navigate to send notifications to entrants by clicking on a specific event they had created, and then clicking 'Additional Actions', and is able to send notifications to 'Invited Entrants' |
+| US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Due by Nov 7th | Organizer also has the option to limit the number of attendees when creating an event, and when they click "Draw Attendees", only that number of attendees will be sampled |
 | US 02.05.03 | As an organizer, I want to draw a replacement applicant if one cancels. | 5 | Low |
-| US 02.06.01 | As an organizer, I want to view a list of chosen entrants. | 5 | Low | Due by Nov 7th | 
-| US 02.06.02 | As an organizer, I want to view cancelled entrants. | 3 | Medium | Due by Nov 7th |
-| US 02.06.03 | As an organizer, I want to view the final list of enrolled entrants. | 5 | Low | Due by Nov 7th |
+| US 02.06.01 | As an organizer, I want to view a list of chosen entrants. | 5 | Low | Due by Nov 7th | Organizer is able to view list of chosen entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View Invited Entrants' |
+| US 02.06.02 | As an organizer, I want to view cancelled entrants. | 3 | Medium | Due by Nov 7th | Organizer is able to view list of cancelled entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View Declined Entrants' |
+| US 02.06.03 | As an organizer, I want to view the final list of enrolled entrants. | 5 | Low | Due by Nov 7th |  Organizer is able to view list of enrolled entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View  Attendees' |
 | US 02.06.04 | As an organizer, I want to cancel entrants who did not sign up. | 3 | Low |
 | US 02.06.05 | As an organizer, I want to export a CSV list of enrolled entrants. | 5 | High |
-| US 02.07.01 | As an organizer, I want to send notifications to all entrants. | 5 | Medium | Due by Nov 7th |
-| US 02.07.02 | As an organizer, I want to send notifications to selected entrants. | 5 | Medium | Due by Nov 7th |
-| US 02.07.03 | As an organizer, I want to send notifications to cancelled entrants. | 3 | High | Due by Nov 7th |
+| US 02.07.01 | As an organizer, I want to send notifications to all entrants. | 5 | Medium | Due by Nov 7th | Organizer is able to send notification to all entrants by viewing an event they created, and then clicking 'Additional Actions' and they have the option to send notifications to 'Declined Entrants', 'Waiting List', 'Invited Entrants' and 'Attendees' |
+| US 02.07.02 | As an organizer, I want to send notifications to selected entrants. | 5 | Medium | Due by Nov 7th | Organizer is able to send notification to all entrants by viewing an event they created, and then clicking 'Additional Actions' and they have the option to send notifications to 'Invited Entrants' |
+| US 02.07.03 | As an organizer, I want to send notifications to cancelled entrants. | 3 | High | Due by Nov 7th | Organizer is able to send notification to all entrants by viewing an event they created, and then clicking 'Additional Actions' and they have the option to send notifications to 'Declined Entrants' |
 
 ---
 
