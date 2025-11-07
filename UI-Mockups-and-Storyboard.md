@@ -1,38 +1,82 @@
-## Figma UI Mockups
+## UI Mockups
 
-Below are the key screens designed for the **Event Lottery System App**, showcasing both user and admin perspectives.
+Below are the key screens designed for the **Event Lottery System App**, showcasing both **user** and **organizer** perspectives.
 
 ---
 
-### Home Screen
-> Displays all available events with “Join Waiting List” and quick event previews.
+### User Interface
+
+#### Authentication  
+> Screens for creating a new account and logging into the app.
 
 <p align="center">
-  <img width="850" alt="Home Screen" src="https://github.com/user-attachments/assets/b4b67784-baac-4ff9-841b-e4e7e80f6444" />
+  <img width="850" alt="Sign Up Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 40 PM" src="https://github.com/user-attachments/assets/ee47483f-b423-4f7d-a9f2-bc3e9116a6cd" />" />
+
+  <img width="850" alt="Login Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 31 PM" src="https://github.com/user-attachments/assets/c787fcbd-4b6f-486d-8faa-d056c81d0ea7" />" />
 </p>
 
 ---
 
-### Event Details Screen
-> Shows full event description, dates, location, poster, and registration status.
+#### Main Navigation  
+> Users can explore events, manage their profile, and receive notifications through the bottom navigation bar.
 
 <p align="center">
-  <img width="850" alt="Event Details Screen" src="https://github.com/user-attachments/assets/f1dcae29-7b5e-4577-a7f2-1a3f3c477afb" />
+  <img width="850" alt="Browse Events Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 12 PM" src="https://github.com/user-attachments/assets/2ff93909-2a98-4d28-aab6-127b608f631d" />" />
+
+  <img width="850" alt="Notifications Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 15 PM" src="https://github.com/user-attachments/assets/3a08d8b0-f06a-40fc-8e39-e8a48cd7a4e6" />" />
+</p>
+
+
+---
+
+#### Profile & Settings  
+> Displays user info, enrolled events, and settings like notification preferences and account deletion.
+
+<p align="center">
+  <img width="850" alt="Profile Overview" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 14 PM" src="https://github.com/user-attachments/assets/2a1ee86b-8940-4416-a310-3ba09609d324" />" />
+  <img width="850" alt="Edit Profile Popup" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 21 PM" src="https://github.com/user-attachments/assets/ac090245-4c24-4004-88e7-eae0db1bda03" />" />
+  <img width="850" alt="Settings Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 29 PM" src="https://github.com/user-attachments/assets/8194fbaf-a210-4f4a-aef0-c9b2c5d005ea" />" />
 </p>
 
 ---
 
-### Notification Screen
-> Displays lottery outcomes and event-related notifications to users.
+#### Event Details  
+> Shows complete event information including registration period, capacity, and current registration status.
 
 <p align="center">
-  <img width="850" alt="Notification Screen" src="https://github.com/user-attachments/assets/43baf106-b818-4ed3-b2b2-e8cc9b5d8eae" />
+  <img width="850" alt="Event Details - Registration Not Started" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 43 PM" src="https://github.com/user-attachments/assets/522d2718-ca4e-4f7b-8b64-874e7f0625ca" />" />
+
+  <img width="850" alt="Event Details - Active Registration" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 28 PM" src="https://github.com/user-attachments/assets/88b5c4c7-fab4-4212-acfa-c073dc80bb6b" />" />
+
+ <img width="850" alt="Event Details - Leave Waitlist" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 57 PM" src="https://github.com/user-attachments/assets/5eebf0ad-219c-42a9-bf99-f2da9ef03950" />" />
+
+</p>
+
+
+---
+
+### Organizer Interface
+
+#### Create Event  
+> Organizers can create new events, set registration periods, and define participant limits.
+
+<p align="center">
+  <img width="850" alt="Create Event Screen" src="<!-- paste create event screenshot here -->" />
 </p>
 
 ---
 
-### Admin Dashboard
-> Allows admin to create, view, and manage events, and run lotteries.
+#### Manage Events  
+> Provides tools for organizers to view, edit, and manage their hosted events.
+
+<p align="center">
+  <img width="850" alt="Organizer Event Management" src="<!-- paste manage event screenshot here -->" />
+</p>
+
+---
+
+### Admin Dashboard  
+> Allows admins to create, view, and manage events, and run lotteries.
 
 <p align="center">
   <img width="850" alt="Organizer Dashboard" src="https://github.com/user-attachments/assets/3ee26ca0-3474-4675-bc5b-7d1c7c2c27a7" />
@@ -40,7 +84,7 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ---
 
-### Admin Edit Panel
+### Admin Edit Panel  
 > Provides tools for editing event details, approving organizers, and moderating content.
 
 <p align="center">
@@ -64,32 +108,3 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 <p align="center">
   <img width="700" alt="Admin Events Alternate View" src="https://github.com/user-attachments/assets/305046a5-f2d4-481a-b5ca-525b5ece8f8b" />
 </p>
-
----
-
-### Organizer Dashboard  
-> Provides organizers with a complete overview of all their created events, including tools to **create, edit, and manage** events, monitor **entrant lists**, **run lotteries**, and **export data**.  
-> The dashboard also displays real-time event statuses and quick navigation options for viewing enrolled users or sending notifications.
-
-<p align="center">
-  <img width="1242" height="830" alt="Organizer Dashboard" src="https://github.com/user-attachments/assets/e7c2f5d4-7a19-4b59-a315-150c3c6cfed1" />
-</p>
-
----
-
-### Event Details Screen  
-> Allows entrants to **view complete event information**, including location, description, and entrant count.  
-> Users can **join or leave the waiting list**, **save** the event, or **generate a QR code** for sharing.  
-> The screen also provides quick access to event actions through a clean and minimal interface.
-
-<p align="center">
-  <img width="557" height="414" alt="EventScreen" src="https://github.com/user-attachments/assets/19556d3a-b88b-464a-b392-99254a0a6fbe" />
-</p>
-
----
-
-
-
-
-
-
