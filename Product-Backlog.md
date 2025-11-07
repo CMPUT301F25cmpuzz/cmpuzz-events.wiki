@@ -36,7 +36,7 @@ The following user stories are derived from the initial project description. Eac
 | ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | 
 |----|-------------|--------------|-------|------------------|-----------------------------------------|
 | US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Due by Nov 7th,Done | Organizer can create event by navigating to "Create Event" via bottom NavBar. By clicking "Finish", a new event will be generated and available for users to join its waitlist | Done |
-| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th | Due by Nov 7th,Done | Organizer is able to 
+| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th,Done | Due by Nov 7th,Done | Organizer is able to 
 | US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Due by Nov 7th,Done | Organizer clicks on event they created, clicks more details, and is able to see list of all entrants for that specific event | Done |
 | US 02.02.02 | As an organizer, I want to view entrant locations on a map. | 8 | Low |
 | US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low |
