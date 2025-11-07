@@ -42,7 +42,7 @@ The following user stories are derived from the initial project description. Eac
 | US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low |
 | US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Due by Nov 7th |
 | US 02.04.01 | As an organizer, I want to upload event posters. | 5 | Medium | 
-| US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | Due by Nov 7th |
+| US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | 
 | US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Due by Nov 7th |
 | US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Due by Nov 7th |
 | US 02.05.03 | As an organizer, I want to draw a replacement applicant if one cancels. | 5 | Low |
