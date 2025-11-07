@@ -7,7 +7,7 @@ The following user stories are derived from the initial project description. Eac
 
 ## Entrant Stories
 
-| ID | User Story | Story Points | Risk | Release | Estimated Finish |
+| ID | User Story | Story Points | Risk | Estimated Finish |
 |----|-------------|--------------|-------|----------|------------------|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Due by Nov 7th |
