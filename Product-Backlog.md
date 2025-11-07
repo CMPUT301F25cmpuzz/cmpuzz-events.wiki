@@ -7,9 +7,9 @@ The following user stories are derived from the initial project description. Eac
 
 ## Entrant Stories
 
-| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done? |
+| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria |
 |----|-------------|--------------|-------|------------------|-----------------------------------------|
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th | User is able to click "join waitlist" and is enrolled in waitlist List | Done |
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th | User is able to click "join waitlist" and is enrolled in waitlist List |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Due by Nov 7th | User is able to click "Leave waitlist" if he had joined the event previously | Done |
 | US 01.01.03 | As an entrant, I want to see a list of events I can join. | 3 | Low | Due by Nov 7th | User is able to scroll through a list of events on "Browse Events" via bottom NavBar | Done |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 5 | Medium |
