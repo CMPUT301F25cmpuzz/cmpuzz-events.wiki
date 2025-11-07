@@ -11,7 +11,7 @@ The purpose of this analysis is to establish a clear blueprint for the system’
 
 Below is the team’s CRC Diagram created in **Draw.io**, which visually summarizes the system’s main classes and their relationships.
 
-![CRC Diagram](https://github.com/user-attachments/assets/04096ed8-bd0c-4567-b241-de2d2c82f6aa)
+<img width="2272" height="1603" alt="CRC_CARDS_PROJECT2 drawio" src="https://github.com/user-attachments/assets/08af86de-dcfe-48c7-b961-d1cc4985f2c6" />
 
 *(Figure 1: CRC Diagram created in Draw.io showing class relationships for the Event Lottery System.)*
 
