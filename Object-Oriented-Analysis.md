@@ -21,15 +21,31 @@ Below is the team’s CRC Diagram created in **Draw.io**, which visually summari
 
 | **Class** | **Responsibilities** | **Collaborators** |
 |------------|----------------------|--------------------|
-| `User` | Stores user data (name, email, device ID, role) and distinguishes between Entrant, Organizer, and Admin. | `Event`, `NotificationManager` |
-| `Entrant` | Joins/leaves waiting lists, views event details, accepts/declines invitations. | `Event`, `NotificationManager`, `LotteryManager` |
-| `Organizer` | Creates and manages events, sets registration periods, and triggers lottery draws. | `Event`, `LotteryManager`, `NotificationManager` |
-| `Admin` | Oversees content moderation; can remove users, events, or posters violating policies. | `User`, `DatabaseHandler`, `Event` |
-| `Event` | Contains event information (title, description, dates, poster, waiting list, attendees). | `User`, `LotteryManager`, `DatabaseHandler` |
-| `LotteryManager` | Randomly selects entrants for events, manages fairness, and handles replacement draws. | `Event`, `DatabaseHandler`, `NotificationManager` |
-| `DatabaseHandler` | Handles Firebase operations (read/write/sync) for users, events, and lotteries. | `User`, `Event` |
-| `NotificationManager` | Sends notifications to entrants, organizers, and admins (e.g., selection updates). | `User`, `Event` |
-| `QRManager` | Generates QR codes for event links and decodes scanned codes to access event details. | `Event`, `User` |
+| `User` | Represents a system user with identifying info, roles, and permissions. | `Event`, `AuthManager`, `NotificationService` |
+| `Entrant` | Represents a participant registered for events; can join or leave events. | `Event`, `User`, `NotificationService` |
+| `Organizer` | Creates and manages events, invitations, and entrant lists. | `Event`, `Entrant`, `NotificationService` |
+| `Admin` | Oversees the platform and can remove users or events violating policies. | `User`, `Event`, `DatabaseHandler` |
+| `AuthManager` | Handles authentication and manages current user sessions. | `FirebaseAuth`, `User`, `DatabaseHandler` |
+| `DatabaseHandler` | Handles Firebase read/write and synchronization for users, events, and notifications. | `User`, `Event`, `NotificationService` |
+| `Event` | Core domain model containing event data (title, description, dates, entrants, invitations). | `User`, `Entrant`, `Invitation`, `EventService` |
+| `EventService` | Handles CRUD operations and synchronizes events with Firebase. | `DatabaseHandler`, `Event`, `User` |
+| `EventEntity` | Backend data model representation of events used by the database. | `Event`, `Invitation`, `User` |
+| `Invitation` | Represents an invitation sent from an organizer to an entrant. | `User`, `Event` |
+| `LotteryManager` | Handles random selection of entrants for event slots and manages fairness. | `Event`, `Entrant`, `NotificationService` |
+| `NotificationService` | Sends and manages notifications (event updates, selections, reminders). | `User`, `Event`, `DatabaseHandler` |
+| `Notification` | Represents a message sent to users for events or system updates. | `User`, `Event` |
+| `ProfileService` | Manages reading and updating user profile data from the backend. | `DatabaseHandler`, `User` |
+| `SettingsManager` | Manages user preferences, such as notifications and privacy settings. | `User`, `NotificationService` |
+| `QRCodeGenerator` | Generates and decodes QR codes for event registration and access. | `Event`, `User` |
+| `HomeViewModel` | Stores live user and event data for the home dashboard. | `EventService`, `User` |
+| `DashboardViewModel` | Manages event summary data for organizers and entrants. | `EventService`, `User` |
+| `NotificationViewModel` | Manages live data for user notifications. | `NotificationService`, `User` |
+| `EventActionMenuFragment` | Provides event actions such as edit, delete, and view entrants. | `EventService`, `NotificationService` |
+| `EventDetailsFragment` | Displays complete event information and registration options. | `EventService`, `Entrant`, `User` |
+| `ProfileFragment` | Displays and edits user profiles. | `ProfileService`, `User`, `DatabaseHandler` |
+| `CreateEventFragment` | Handles event creation and submission to backend. | `EventService`, `AuthManager`, `User` |
+| `MainActivity` | Core activity managing navigation and global app flow. | `AuthManager`, `FragmentManager`, `User` |
+| `NotificationAdapter` | Displays and binds notifications to the user interface. | `NotificationService`, `Notification` |
 
 ---
 
