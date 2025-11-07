@@ -15,18 +15,18 @@ The following user stories are derived from the initial project description. Eac
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 5 | Medium |
 | US 01.02.01 | As an entrant, I want to provide my personal information. | 3 | Medium | Due by Nov 7th |
 | US 01.02.02 | As an entrant, I want to update my profile information. | 3 | Low | Due by Nov 7th |
-| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium | Due by Nov 7th |
+| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium |  
 | US 01.02.04 | As an entrant, I want to delete my profile. | 3 | Medium | Due by Nov 7th |
-| US 01.04.01 | As an entrant, I want to receive notifications when I am chosen. | 5 | Medium |
+| US 01.04.01 | As an entrant, I want to receive notifications when I am chosen. | 5 | Medium | Due by Nov 7th |
 | US 01.04.02 | As an entrant, I want to receive notifications when I am not chosen. | 3 | Low |
-| US 01.04.03 | As an entrant, I want to opt out of receiving notifications. | 3 | Medium |
+| US 01.04.03 | As an entrant, I want to opt out of receiving notifications. | 3 | Medium | Due by Nov 7th |
 | US 01.05.01 | As an entrant, I want another chance if someone declines. | 5 | Medium |
-| US 01.05.02 | As an entrant, I want to accept the invitation when chosen. | 3 | Low |
-| US 01.05.03 | As an entrant, I want to decline the invitation when chosen. | 3 | Low |
-| US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | Due by Nov 7th |
+| US 01.05.02 | As an entrant, I want to accept the invitation when chosen. | 3 | Low | Due by Nov 7th |
+| US 01.05.03 | As an entrant, I want to decline the invitation when chosen. | 3 | Low | Due by Nov 7th |
+| US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | 
 | US 01.05.05 | As an entrant, I want to view lottery criteria and fairness guidelines. | 5 | Medium |
 | US 01.06.01 | As an entrant, I want to view event details via QR code. | 5 | Medium |
-| US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Due by Nov 7th |
+| US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Due by Nov 7th | 
 | US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High |
 
 ---
