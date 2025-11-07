@@ -27,7 +27,7 @@ The following user stories are derived from the initial project description. Eac
 | US 01.05.05 | As an entrant, I want to view lottery criteria and fairness guidelines. | 5 | Medium | Later |
 | US 01.06.01 | As an entrant, I want to view event details via QR code. | 5 | Medium | Later |
 | US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Later | Due by Nov 7th |
-| US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High | Later | Due by Nov 7th |
+| US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High | Later |
 
 ---
 
