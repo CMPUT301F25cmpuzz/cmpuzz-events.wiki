@@ -10,9 +10,8 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Screens for creating a new account and logging into the app.
 
 <p align="center">
-  <img width="850" alt="Sign Up Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 40 PM" src="https://github.com/user-attachments/assets/ee47483f-b423-4f7d-a9f2-bc3e9116a6cd" />" />
-
-  <img width="850" alt="Login Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 31 PM" src="https://github.com/user-attachments/assets/c787fcbd-4b6f-486d-8faa-d056c81d0ea7" />" />
+  <img width="443" height="973" alt="Sign Up Screen" src="https://github.com/user-attachments/assets/ee47483f-b423-4f7d-a9f2-bc3e9116a6cd" />
+  <img width="443" height="973" alt="Login Screen" src="https://github.com/user-attachments/assets/c787fcbd-4b6f-486d-8faa-d056c81d0ea7" />
 </p>
 
 ---
@@ -21,11 +20,9 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Users can explore events, manage their profile, and receive notifications through the bottom navigation bar.
 
 <p align="center">
-  <img width="850" alt="Browse Events Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 12 PM" src="https://github.com/user-attachments/assets/2ff93909-2a98-4d28-aab6-127b608f631d" />" />
-
-  <img width="850" alt="Notifications Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 37 15 PM" src="https://github.com/user-attachments/assets/3a08d8b0-f06a-40fc-8e39-e8a48cd7a4e6" />" />
+  <img width="443" height="973" alt="Browse Events Screen" src="https://github.com/user-attachments/assets/2ff93909-2a98-4d28-aab6-127b608f631d" />
+  <img width="443" height="973" alt="Notifications Screen" src="https://github.com/user-attachments/assets/3a08d8b0-f06a-40fc-8e39-e8a48cd7a4e6" />
 </p>
-
 
 ---
 
@@ -33,9 +30,9 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Displays user info, enrolled events, and settings like notification preferences and account deletion.
 
 <p align="center">
-  <img width="850" alt="Profile Overview" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 14 PM" src="https://github.com/user-attachments/assets/2a1ee86b-8940-4416-a310-3ba09609d324" />" />
-  <img width="850" alt="Edit Profile Popup" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 21 PM" src="https://github.com/user-attachments/assets/ac090245-4c24-4004-88e7-eae0db1bda03" />" />
-  <img width="850" alt="Settings Screen" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 36 29 PM" src="https://github.com/user-attachments/assets/8194fbaf-a210-4f4a-aef0-c9b2c5d005ea" />" />
+  <img width="443" height="973" alt="Profile Overview" src="https://github.com/user-attachments/assets/2a1ee86b-8940-4416-a310-3ba09609d324" />
+  <img width="443" height="973" alt="Edit Profile Popup" src="https://github.com/user-attachments/assets/ac090245-4c24-4004-88e7-eae0db1bda03" />
+  <img width="443" height="973" alt="Settings Screen" src="https://github.com/user-attachments/assets/8194fbaf-a210-4f4a-aef0-c9b2c5d005ea" />
 </p>
 
 ---
@@ -44,14 +41,10 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Shows complete event information including registration period, capacity, and current registration status.
 
 <p align="center">
-  <img width="850" alt="Event Details - Registration Not Started" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 43 PM" src="https://github.com/user-attachments/assets/522d2718-ca4e-4f7b-8b64-874e7f0625ca" />" />
-
-  <img width="850" alt="Event Details - Active Registration" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 28 PM" src="https://github.com/user-attachments/assets/88b5c4c7-fab4-4212-acfa-c073dc80bb6b" />" />
-
- <img width="850" alt="Event Details - Leave Waitlist" src="<img width="443" height="973" alt="Screenshot 2025-11-07 at 4 35 57 PM" src="https://github.com/user-attachments/assets/5eebf0ad-219c-42a9-bf99-f2da9ef03950" />" />
-
+  <img width="443" height="973" alt="Event Details - Registration Not Started" src="https://github.com/user-attachments/assets/522d2718-ca4e-4f7b-8b64-874e7f0625ca" />
+  <img width="443" height="973" alt="Event Details - Active Registration" src="https://github.com/user-attachments/assets/88b5c4c7-fab4-4212-acfa-c073dc80bb6b" />
+  <img width="443" height="973" alt="Event Details - Leave Waitlist" src="https://github.com/user-attachments/assets/5eebf0ad-219c-42a9-bf99-f2da9ef03950" />
 </p>
-
 
 ---
 
