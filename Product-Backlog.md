@@ -59,8 +59,8 @@ The following user stories are derived from the initial project description. Eac
 
 ## Admin Stories
 
-| ID | User Story | Story Points | Risk | Release |
-|----|-------------|--------------|-------|----------|
+| ID | User Story | Story Points | Risk | Release | Estimated Finish |
+|----|-------------|--------------|-------|----------|------------------|
 | US 03.01.01 | As an administrator, I want to remove events. | 5 | High | Later |
 | US 03.02.01 | As an administrator, I want to remove user profiles. | 5 | Medium | Later |
 | US 03.03.01 | As an administrator, I want to remove images. | 3 | Low | Later |
