@@ -34,7 +34,7 @@ The following user stories are derived from the initial project description. Eac
 ## Organizer Stories
 
 | ID | User Story | Story Points | Risk | Estimated Finish |
-|----|-------------|--------------|-------|----------|------------------|
+|----|-------------|--------------|-------|------------------|
 | US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Due by Nov 7th |
 | US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th |
 | US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Due by Nov 7th |
