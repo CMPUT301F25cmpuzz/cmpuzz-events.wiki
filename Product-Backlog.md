@@ -7,27 +7,27 @@ The following user stories are derived from the initial project description. Eac
 
 ## Entrant Stories
 
-| ID | User Story | Story Points | Risk | Release |
-|----|-------------|--------------|-------|----------|
-| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Later |
-| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Later |
-| US 01.01.03 | As an entrant, I want to see a list of events I can join. | 3 | Low | Later |
+| ID | User Story | Story Points | Risk | Release | Estimated Finish |
+|----|-------------|--------------|-------|----------|------------------|
+| US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Later | Due by Nov 7th |
+| US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Later | Due by Nov 7th |
+| US 01.01.03 | As an entrant, I want to see a list of events I can join. | 3 | Low | Later | Due by Nov 7th |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 5 | Medium | Later |
-| US 01.02.01 | As an entrant, I want to provide my personal information. | 3 | Medium | Later |
-| US 01.02.02 | As an entrant, I want to update my profile information. | 3 | Low | Later |
-| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium | Later |
-| US 01.02.04 | As an entrant, I want to delete my profile. | 3 | Medium | Later |
+| US 01.02.01 | As an entrant, I want to provide my personal information. | 3 | Medium | Later | Due by Nov 7th |
+| US 01.02.02 | As an entrant, I want to update my profile information. | 3 | Low | Later | Due by Nov 7th |
+| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium | Later | Due by Nov 7th |
+| US 01.02.04 | As an entrant, I want to delete my profile. | 3 | Medium | Later | Due by Nov 7th |
 | US 01.04.01 | As an entrant, I want to receive notifications when I am chosen. | 5 | Medium | Later |
 | US 01.04.02 | As an entrant, I want to receive notifications when I am not chosen. | 3 | Low | Later |
 | US 01.04.03 | As an entrant, I want to opt out of receiving notifications. | 3 | Medium | Later |
 | US 01.05.01 | As an entrant, I want another chance if someone declines. | 5 | Medium | Later |
 | US 01.05.02 | As an entrant, I want to accept the invitation when chosen. | 3 | Low | Later |
 | US 01.05.03 | As an entrant, I want to decline the invitation when chosen. | 3 | Low | Later |
-| US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | Later |
+| US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | Later | Due by Nov 7th |
 | US 01.05.05 | As an entrant, I want to view lottery criteria and fairness guidelines. | 5 | Medium | Later |
 | US 01.06.01 | As an entrant, I want to view event details via QR code. | 5 | Medium | Later |
-| US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Later |
-| US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High | Later |
+| US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Later | Due by Nov 7th |
+| US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High | Later | Due by Nov 7th |
 
 ---
 
@@ -35,25 +35,25 @@ The following user stories are derived from the initial project description. Eac
 
 | ID | User Story | Story Points | Risk | Release |
 |----|-------------|--------------|-------|----------|
-| US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Later |
-| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Later |
-| US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Later |
+| US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Later | Due by Nov 7th |
+| US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Later | Due by Nov 7th |
+| US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Later | Due by Nov 7th |
 | US 02.02.02 | As an organizer, I want to view entrant locations on a map. | 8 | Low | Later |
 | US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low | Later |
-| US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Later |
-| US 02.04.01 | As an organizer, I want to upload event posters. | 5 | Medium | Later |
-| US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | Later |
-| US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Later |
-| US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Later |
+| US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Later | Due by Nov 7th |
+| US 02.04.01 | As an organizer, I want to upload event posters. | 5 | Medium | Later | Due by Nov 7th |
+| US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | Later | Due by Nov 7th |
+| US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Later | Due by Nov 7th |
+| US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Later | Due by Nov 7th |
 | US 02.05.03 | As an organizer, I want to draw a replacement applicant if one cancels. | 5 | Low | Later |
-| US 02.06.01 | As an organizer, I want to view a list of chosen entrants. | 5 | Low | Later |
-| US 02.06.02 | As an organizer, I want to view cancelled entrants. | 3 | Medium | Later |
-| US 02.06.03 | As an organizer, I want to view the final list of enrolled entrants. | 5 | Low | Later |
+| US 02.06.01 | As an organizer, I want to view a list of chosen entrants. | 5 | Low | Later | Due by Nov 7th |
+| US 02.06.02 | As an organizer, I want to view cancelled entrants. | 3 | Medium | Later | Due by Nov 7th |
+| US 02.06.03 | As an organizer, I want to view the final list of enrolled entrants. | 5 | Low | Later | Due by Nov 7th |
 | US 02.06.04 | As an organizer, I want to cancel entrants who did not sign up. | 3 | Low | Later |
 | US 02.06.05 | As an organizer, I want to export a CSV list of enrolled entrants. | 5 | High | Later |
-| US 02.07.01 | As an organizer, I want to send notifications to all entrants. | 5 | Medium | Later |
-| US 02.07.02 | As an organizer, I want to send notifications to selected entrants. | 5 | Medium | Later |
-| US 02.07.03 | As an organizer, I want to send notifications to cancelled entrants. | 3 | High | Later |
+| US 02.07.01 | As an organizer, I want to send notifications to all entrants. | 5 | Medium | Later | Due by Nov 7th |
+| US 02.07.02 | As an organizer, I want to send notifications to selected entrants. | 5 | Medium | Later | Due by Nov 7th |
+| US 02.07.03 | As an organizer, I want to send notifications to cancelled entrants. | 3 | High | Later | Due by Nov 7th |
 
 ---
 
