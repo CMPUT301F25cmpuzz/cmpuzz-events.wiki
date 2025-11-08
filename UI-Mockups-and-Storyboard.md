@@ -50,38 +50,72 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ### Organizer Interface
 
+#### Organizer Home  
+> Provides organizers with a full overview of their created events and access to tools like **Draw Attendees** and **View Event**.
+
+<p align="center">
+  <img width="443" height="973" alt="Organizer Home" src="https://github.com/user-attachments/assets/96ee2d33-0388-4ca3-9d6d-d7cf7c6fa3d0" />
+</p>
+
+
+
+
+---
+
+#### Event Details (Organizer View)  
+> Shows detailed event information and enrolled users with options to **Edit**, **View Map**, or **Share** the event.
+
+<p align="center">
+  <img width="443" height="973" alt="Organizer Event Details" src="https://github.com/user-attachments/assets/79af03ca-d316-4cf2-88a1-bd8cb850ddd0" />
+</p>
+
+---
+
+#### Action Menu  
+> Allows organizers to manage entrants (waitlist, invited, attendees, declined) and send targeted notifications.
+
+<p align="center">
+  <img width="443" height="973" alt="Action Menu" src="https://github.com/user-attachments/assets/2bd111b8-40d1-46de-9264-cc111446e1dd" />
+</p>
+
+---
+
+#### View Entrants  
+> Displays all entrants categorized under different tabs — **Waitlist**, **Invited**, **Attendees**, and **Declined**.
+
+<p align="center">
+  <img width="443" height="973" alt="View Entrants" src="https://github.com/user-attachments/assets/ee7b57bb-f812-4f06-87f9-18e36de6d955" />
+</p>
+
+
+---
+
 #### Create Event  
-> Organizers can create new events, set registration periods, and define participant limits.
+> Organizers can create new events, upload posters, toggle settings, and set registration periods.
 
 <p align="center">
-  <img width="850" alt="Create Event Screen" src="<!-- paste create event screenshot here -->" />
+  <img width="443" height="973" alt="Create Event Screen" src="https://github.com/user-attachments/assets/5c77c6db-fa9a-48a0-99a2-4d344c1aca90" />
+  <img width="443" height="973" alt="Date Picker Dialog" src="https://github.com/user-attachments/assets/14fd4083-8e8b-4df6-9f4a-d8f11ce5ce6b" />
 </p>
+
 
 ---
 
-#### Manage Events  
-> Provides tools for organizers to view, edit, and manage their hosted events.
+#### Notifications (Organizer)  
+> Organizers receive updates about invitation responses, including accepted or declined invitations.
 
 <p align="center">
-  <img width="850" alt="Organizer Event Management" src="<!-- paste manage event screenshot here -->" />
+  <img width="443" height="973" alt="Organizer Notifications" src="https://github.com/user-attachments/assets/efb5c898-f9f2-440c-a129-f82450514603" />
 </p>
+
 
 ---
 
-### Admin Dashboard  
-> Allows admins to create, view, and manage events, and run lotteries.
+#### Organizer Profile  
+> Displays organizer account details and allows editing or logging out.
 
 <p align="center">
-  <img width="850" alt="Organizer Dashboard" src="https://github.com/user-attachments/assets/3ee26ca0-3474-4675-bc5b-7d1c7c2c27a7" />
-</p>
-
----
-
-### Admin Edit Panel  
-> Provides tools for editing event details, approving organizers, and moderating content.
-
-<p align="center">
-  <img width="850" alt="Admin Edit Panel" src="https://github.com/user-attachments/assets/d19af67e-7ab4-4c56-9ab8-34644b2d4dde" />
+  <img width="443" height="973" alt="Organizer Profile" src="https://github.com/user-attachments/assets/802ce330-6f7a-44ce-a4c1-ffc828a8fa56" />
 </p>
 
 ---
