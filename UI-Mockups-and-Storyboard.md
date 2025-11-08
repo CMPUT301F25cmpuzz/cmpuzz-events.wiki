@@ -50,14 +50,22 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 
 ### Organizer Interface
 
+#### Authentication  
+> Screens for creating a new account and logging into the app.
+
+<p align="center">
+  <img width="443" height="973" alt="Sign Up Screen" src="https://github.com/user-attachments/assets/ee47483f-b423-4f7d-a9f2-bc3e9116a6cd" />
+  <img width="443" height="973" alt="Login Screen" src="https://github.com/user-attachments/assets/c787fcbd-4b6f-486d-8faa-d056c81d0ea7" />
+</p>
+
+---
+
 #### Organizer Home  
 > Provides organizers with a full overview of their created events and access to tools like **Draw Attendees** and **View Event**.
 
 <p align="center">
   <img width="443" height="973" alt="Organizer Home" src="https://github.com/user-attachments/assets/96ee2d33-0388-4ca3-9d6d-d7cf7c6fa3d0" />
 </p>
-
-
 
 
 ---
