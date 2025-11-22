@@ -12,10 +12,10 @@ The following user stories are derived from the initial project description. Eac
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th, Done | User is able to click "join waitlist" and is enrolled in waitlist List |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Due by Nov 7th,Done | User is able to click "Leave waitlist" if he had joined the event previously | Done |
 | US 01.01.03 | As an entrant, I want to see a list of events I can join. | 3 | Low | Due by Nov 7th,Done | User is able to scroll through a list of events on "Browse Events" via bottom NavBar | Done |
-| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 5 | Medium ||||| Kieran |
+| US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 5 | Medium |||| Kieran |
 | US 01.02.01 | As an entrant, I want to provide my personal information. | 3 | Medium | Due by Nov 7th,Done | User is able to click Sign Up on the login page and inputs their personal information tied to their account | Done |
 | US 01.02.02 | As an entrant, I want to update my profile information. | 3 | Low | Due by Nov 7th,Done | User is able to click an "Edit" button which will allow them to update their information including Full Name, Username, Email. Will fully update information on firebase | Done |
-| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium ||||| Kieran |
+| US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium |||| Kieran |
 | US 01.02.04 | As an entrant, I want to delete my profile. | 3 | Medium | Due by Nov 7th,Done | User is able to delete their profile which cannot be used to log in anymore, and they will be removed from any event list (waiting list, attendee list, declined list) | Done |
 | US 01.04.01 | As an entrant, I want to receive notifications when I am chosen. | 5 | Medium | Due by Nov 7th,Done | User is pinged a notification when chosen which they can look directly at if they navigate to the notifications page via bottom NavBar | Done |
 | US 01.04.02 | As an entrant, I want to receive notifications when I am not chosen. | 3 | Low |
