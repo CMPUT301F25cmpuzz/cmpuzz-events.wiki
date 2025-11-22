@@ -39,7 +39,7 @@ The following user stories are derived from the initial project description. Eac
 | US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th | Organizer is able to set registration periods | Done |
 | US 02.02.01 | As an organizer, I want to view the list of entrants for my events. | 5 | Medium | Due by Nov 7th | Organizer clicks on event they created, clicks more details, and is able to see list of all entrants for that specific event | Done |
 | US 02.02.02 | As an organizer, I want to view entrant locations on a map. | 8 | Low | Due by Dec 1st |
-| US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low | Due by Dec 1st |||| Norman |
+| US 02.02.03 | As an organizer, I want to enable/disable geolocation requirements. | 5 | Low | Due by Dec 1st ||| Norman |
 | US 02.03.01 | As an organizer, I want to limit the number of entrants. | 5 | Medium | Due by Nov 7th | When creating an event, the organizer can toggle a field "Limit Entrants", and they are able to type on a EditText which will allow them to input the max number of entrants | Done |
 | US 02.04.01 | As an organizer, I want to upload event posters. | 5 | Medium | Due by Dec 1st |
 | US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | Due by Dec 1st |
