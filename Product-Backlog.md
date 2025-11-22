@@ -7,7 +7,7 @@ The following user stories are derived from the initial project description. Eac
 
 ## Entrant Stories
 
-| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done? | assignees |
+| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done? | Assignees |
 |----|-------------|--------------|-------|------------------|-----------------------------------------|--------------|--------|
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 5 | Low | Due by Nov 7th | User is able to click "join waitlist" and is enrolled in waitlist List | Done |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 3 | Low | Due by Nov 7th | User is able to click "Leave waitlist" if he had joined the event previously | Done |
@@ -33,7 +33,7 @@ The following user stories are derived from the initial project description. Eac
 
 ## Organizer Stories
 
-| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done | assignees |
+| ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done | Assignees |
 |----|-------------|--------------|-------|------------------|-----------------------------------------|------|--------|
 | US 02.01.01 | As an organizer, I want to create new events and generate QR codes. | 8 | High | Due by Nov 7th | Organizer can create event by navigating to "Create Event" via bottom NavBar. By clicking "Finish", a new event will be generated and available for users to join its waitlist | Done |
 | US 02.01.04 | As an organizer, I want to set registration periods. | 5 | High | Due by Nov 7th | Organizer is able to set registration periods | Done |
