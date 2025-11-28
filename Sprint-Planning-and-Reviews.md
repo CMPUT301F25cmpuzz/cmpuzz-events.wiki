@@ -18,7 +18,7 @@ The **Sprint Planning and Reviews** page tracks weekly development progress for 
 ## Sprint Planning Template
 Use this structure at the start of each sprint:
 
-### Sprint X – Planning
+### Sprint – Planning
 - **Start Date:**  
 - **End Date:**  
 - **Planned User Stories:**
@@ -31,7 +31,7 @@ Use this structure at the start of each sprint:
 
 ## Example
 
-### Sprint 1 – Planning
+### Sprint – Planning
 - **Start Date:** Nov 23  
 - **End Date:** Dec 1  
 - **Sprint Goal:** Finish left over user stories post reading week sprint 
