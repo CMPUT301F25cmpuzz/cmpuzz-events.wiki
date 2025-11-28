@@ -1,7 +1,7 @@
 # Sprint Planning and Reviews
 
 ## Overview
-The **Sprint Planning and Reviews** page tracks weekly development progress for the Event Lottery System. Each sprint begins with selecting user stories, assigning team members, and defining deliverables. At the end of the week, a review is conducted with the TA mentor to verify completed work and adjust priorities.
+The **Sprint Planning and Reviews** page tracks weekly development progress for the Event Lottery System. Each sprint begins with selecting user stories, assigning team members.
 
 ---
 
