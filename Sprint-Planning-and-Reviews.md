@@ -21,29 +21,12 @@ Use this structure at the start of each sprint:
 ### Sprint X – Planning
 - **Start Date:**  
 - **End Date:**  
-- **Sprint Goal:**  
 - **Planned User Stories:**
   - USxx – Description  
     - Assigned to:  
   - USxx – Description  
     - Assigned to:  
 - **Expected Deliverables:**
-
----
-
-## Sprint Review Template
-Use this structure during lab meetings with your TA mentor:
-
-### Sprint X – Review
-- **Review Date:**  
-- **Completed User Stories:**
-  - USxx – Description  
-  - USxx – Description  
-- **Demo Summary:**  
-- **Feedback from TA Mentor:**  
-- **Carry-Over Items:**  
-  - USxx – Reason for carry-over  
-- **Next Steps:**  
 
 ---
 
@@ -59,16 +42,6 @@ Use this structure during lab meetings with your TA mentor:
   - US02 – Organizer can create an event  
     - Assigned to: North  
 - **Expected Deliverables:** Working project template and event creation UI.
-
-### Sprint 1 – Review
-- **Review Date:** Jan 17  
-- **Completed User Stories:**
-  - US01 – Initialize Android project structure  
-- **Demo Summary:** Demonstrated basic app skeleton and navigation.  
-- **Feedback from TA Mentor:** Add input validation for event creation.  
-- **Carry-Over Items:**  
-  - US02 – UI incomplete, needs Firebase integration  
-- **Next Steps:** Finish event creation flow; begin QR code generation.
 
 ---
 
