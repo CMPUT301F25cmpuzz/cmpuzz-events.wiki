@@ -10,7 +10,6 @@ The **Sprint Planning and Reviews** page tracks weekly development progress for 
 ### Core Goals
 - Record planned user stories for each sprint.
 - Assign responsibilities to team members.
-- Document completed work during weekly reviews.
 - Provide transparency and accountability across the development cycle.
 
 ---
