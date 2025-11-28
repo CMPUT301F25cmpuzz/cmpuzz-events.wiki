@@ -26,22 +26,46 @@ Use this structure at the start of each sprint:
     - Assigned to:  
   - USxx – Description  
     - Assigned to:  
-- **Expected Deliverables:**
 
 ---
 
 ## Example
 
 ### Sprint 1 – Planning
-- **Start Date:** Jan 10  
-- **End Date:** Jan 17  
-- **Sprint Goal:** Set up project structure and implement basic event creation.  
+- **Start Date:** Nov 23  
+- **End Date:** Dec 1  
+- **Sprint Goal:** Finish left over user stories post reading week sprint 
 - **Planned User Stories:**
-  - US01 – Initialize Android project structure  
-    - Assigned to: Alice  
-  - US02 – Organizer can create an event  
-    - Assigned to: North  
-- **Expected Deliverables:** Working project template and event creation UI.
+  - US 01.01.04 –  
+    - Assigned to:  Kieran
+  - US 01.02.03 –   
+    - Assigned to:  Kieran 
+  - US 01.05.04 –  
+    - Assigned to:  Kieran
+  - US 01.05.05 –   
+    - Assigned to:  Kieran 
+  - US 01.06.01 –  
+    - Assigned to:  Andy
+  - US 02.02.02 –   
+    - Assigned to:  Norman
+  - US 02.02.03 –   
+    - Assigned to:  Norman
+  - US 02.04.01 –   
+    - Assigned to:  Kaustubh
+  - US 02.04.02 –   
+    - Assigned to:  Kaustubh 
+  - US 02.06.04 –   
+    - Assigned to:  Kaustubh
+  - US 02.06.05 –   
+    - Assigned to:  Kieran 
+  - US 03.01.01 –   
+    - Assigned to:  Nathan
+  - US 03.02.01 –   
+    - Assigned to:  Nathan 
+  - US 03.04.01 –   
+    - Assigned to:  Nathan
+  - US 03.05.01 –   
+    - Assigned to:  Nathan 
 
 ---
 
