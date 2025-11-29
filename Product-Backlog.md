@@ -59,7 +59,7 @@ The following user stories are derived from the initial project description. Eac
 
 ## Admin Stories
 
-| ID | User Story | Story Points | Risk | Release | Estimated Finish | Assignees | 
+| ID | User Story | Story Points | Risk | Estimated Finish | Done? | Assignees | 
 |----|-------------|--------------|-------|----------|------------------|--------|
 | US 03.01.01 | As an administrator, I want to remove events. | 5 | High | Due by Dec 1st || Nate |
 | US 03.02.01 | As an administrator, I want to remove user profiles. | 5 | Medium | Due by Dec 1st || Nate |
