@@ -18,9 +18,9 @@ The following user stories are derived from the initial project description. Eac
 | US 01.02.03 | As an entrant, I want a history of past event registrations. | 5 | Medium | Due by Dec 1st ||| Kieran |
 | US 01.02.04 | As an entrant, I want to delete my profile. | 3 | Medium | Due by Nov 7th | User is able to delete their profile which cannot be used to log in anymore, and they will be removed from any event list (waiting list, attendee list, declined list) | Done |
 | US 01.04.01 | As an entrant, I want to receive notifications when I am chosen. | 5 | Medium | Due by Nov 7th| User is pinged a notification when chosen which they can look directly at if they navigate to the notifications page via bottom NavBar | Done |
-| US 01.04.02 | As an entrant, I want to receive notifications when I am not chosen. | 3 | Low | Due by Dec 1st |
+| US 01.04.02 | As an entrant, I want to receive notifications when I am not chosen. | 3 | Low | Due by Dec 1st ||| Iteqaan |
 | US 01.04.03 | As an entrant, I want to opt out of receiving notifications. | 3 | Medium | Due by Nov 7th | User has a toggle for receiving notifications which when turned off, doesn't ping the user any notifications. Previous notifications are still accessible by the user considering their toggle was turned on | Done |
-| US 01.05.01 | As an entrant, I want another chance if someone declines. | 5 | Medium | Due by Dec 1st |
+| US 01.05.01 | As an entrant, I want another chance if someone declines. | 5 | Medium | Due by Dec 1st ||| Iteqaan |
 | US 01.05.02 | As an entrant, I want to accept the invitation when chosen. | 3 | Low | Due by Nov 7th | User has the option of accepting an invitation either in their profile page or their notifications page by clicking the button "Accept" | Done |
 | US 01.05.03 | As an entrant, I want to decline the invitation when chosen. | 3 | Low | Due by Nov 7th | User has the option of declining an invitation either in their profile page or their notifications page by clicking the button "Decline" | Done |
 | US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | Due by Dec 1st ||| Kieran |
@@ -45,7 +45,7 @@ The following user stories are derived from the initial project description. Eac
 | US 02.04.02 | As an organizer, I want to update event posters. | 3 | Low | Due by Dec 1st ||| Kaustubh |
 | US 02.05.01 | As an organizer, I want to send notifications to chosen entrants. | 5 | Medium | Due by Nov 7th | Organizer can navigate to send notifications to entrants by clicking on a specific event they had created, and then clicking 'Additional Actions', and is able to send notifications to 'Invited Entrants' | Done |
 | US 02.05.02 | As an organizer, I want to sample a specific number of attendees. | 8 | Low | Due by Nov 7th | Organizer also has the option to limit the number of attendees when creating an event, and when they click "Draw Attendees", only that number of attendees will be sampled | Done |
-| US 02.05.03 | As an organizer, I want to draw a replacement applicant if one cancels. | 5 | Low | Due by Dec 1st |
+| US 02.05.03 | As an organizer, I want to draw a replacement applicant if one cancels. | 5 | Low | Due by Dec 1st ||| Iteqaan |
 | US 02.06.01 | As an organizer, I want to view a list of chosen entrants. | 5 | Low | Due by Nov 7th | Organizer is able to view list of chosen entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View Invited Entrants' | Done |
 | US 02.06.02 | As an organizer, I want to view cancelled entrants. | 3 | Medium | Due by Nov 7th | Organizer is able to view list of cancelled entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View Declined Entrants' | Done |
 | US 02.06.03 | As an organizer, I want to view the final list of enrolled entrants. | 5 | Low | Due by Nov 7th |  Organizer is able to view list of enrolled entrants by viewing an event they created, and then clicking 'Additional Actions' and 'View  Attendees' | Done |
@@ -68,7 +68,7 @@ The following user stories are derived from the initial project description. Eac
 | US 03.05.01 | As an administrator, I want to browse profiles. | 3 | High | Due by Dec 1st ||| Nate |
 | US 03.06.01 | As an administrator, I want to browse uploaded images. | 3 | Medium | Due by Dec 1st |
 | US 03.07.01 | As an administrator, I want to remove organizers that violate policy. | 5 | High | Due by Dec 1st |
-| US 03.08.01 | As an administrator, I want to review logs of all notifications sent. | 8 | Medium | Due by Dec 1st |
+| US 03.08.01 | As an administrator, I want to review logs of all notifications sent. | 8 | Medium | Due by Dec 1st ||| Iteqaan |
 
 ---
 
