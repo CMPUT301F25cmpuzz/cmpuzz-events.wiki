@@ -61,11 +61,11 @@ The following user stories are derived from the initial project description. Eac
 
 | ID | User Story | Story Points | Risk | Estimated Finish | Acceptance Criteria | Done? | Assignees | 
 |----|-------------|--------------|-------|----------|------------------|--------|---------|
-| US 03.01.01 | As an administrator, I want to remove events. | 5 | High | Due by Dec 1st || Nate |
-| US 03.02.01 | As an administrator, I want to remove user profiles. | 5 | Medium | Due by Dec 1st || Nate |
+| US 03.01.01 | As an administrator, I want to remove events. | 5 | High | Due by Dec 1st ||| Nate |
+| US 03.02.01 | As an administrator, I want to remove user profiles. | 5 | Medium | Due by Dec 1st ||| Nate |
 | US 03.03.01 | As an administrator, I want to remove images. | 3 | Low | Due by Dec 1st |
-| US 03.04.01 | As an administrator, I want to browse events. | 3 | High | Due by Dec 1st || Nate |
-| US 03.05.01 | As an administrator, I want to browse profiles. | 3 | High | Due by Dec 1st || Nate |
+| US 03.04.01 | As an administrator, I want to browse events. | 3 | High | Due by Dec 1st ||| Nate |
+| US 03.05.01 | As an administrator, I want to browse profiles. | 3 | High | Due by Dec 1st ||| Nate |
 | US 03.06.01 | As an administrator, I want to browse uploaded images. | 3 | Medium | Due by Dec 1st |
 | US 03.07.01 | As an administrator, I want to remove organizers that violate policy. | 5 | High | Due by Dec 1st |
 | US 03.08.01 | As an administrator, I want to review logs of all notifications sent. | 8 | Medium | Due by Dec 1st |
