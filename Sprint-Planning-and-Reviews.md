@@ -1,7 +1,7 @@
 # Sprint Planning and Reviews
 
 ## Overview
-The **Sprint Planning and Reviews** page tracks weekly development progress for the Event Lottery System. Each sprint begins with selecting user stories, assigning team members.
+The **Sprint Planning and Reviews** page tracks weekly development progress for the Event Lottery System. A sprint begins with selecting user stories, assigning team members.
 
 ---
 
