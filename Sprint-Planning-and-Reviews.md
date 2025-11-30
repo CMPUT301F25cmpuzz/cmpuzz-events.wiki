@@ -77,6 +77,10 @@ Use this structure at the start of each sprint:
     - Assigned to:  Iteqaan 
   - US 03.07.01 –   
     - Assigned to:  Nathan 
+  - US 03.03.01 –   
+    - Assigned to:  N/A 
+  - US 03.06.01 –   
+    - Assigned to:  N/A
 
 
 ---
