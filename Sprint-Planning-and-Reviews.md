@@ -54,7 +54,7 @@ Use this structure at the start of each sprint:
   - US 02.04.02 –   
     - Assigned to:  Kaustubh 
   - US 02.06.04 –   
-    - Assigned to:  Kaustubh
+    - Assigned to:  Kieran
   - US 02.06.05 –   
     - Assigned to:  Kieran 
   - US 03.01.01 –   
