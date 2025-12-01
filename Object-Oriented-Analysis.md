@@ -69,7 +69,7 @@ They illustrate how each component interacts and clarify how user stories will b
 
 Below is the team’s UML Diagram created in **Draw.io**, which visually summarizes the system’s main classes, respective responsibilities, and their relationships.
 
-![Image](https://github.com/user-attachments/assets/a66bec86-9bb1-44af-8f43-540e76e438de)
+<img src="https://github.com/user-attachments/assets/b86c0826-123c-403d-848a-729f76cfd5d9" width="1200">
 
 *(Figure 2: UML Diagram created in Draw.io showing class relationships.)*
 
