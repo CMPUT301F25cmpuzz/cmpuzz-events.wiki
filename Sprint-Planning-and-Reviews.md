@@ -81,6 +81,8 @@ Use this structure at the start of each sprint:
     - Assigned to:  N/A 
   - US 03.06.01 –   
     - Assigned to:  N/A
+  - Update Wiki, UML, CRC -
+    - Assigned to:  Kieran
 
 
 ---
