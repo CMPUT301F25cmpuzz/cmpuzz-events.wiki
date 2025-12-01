@@ -20,8 +20,8 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Users can explore events, manage their profile, and receive notifications through the bottom navigation bar.
 
 <p align="center">
-  <img width="443" height="973" alt="Browse Events Screen" src="https://github.com/user-attachments/assets/2ff93909-2a98-4d28-aab6-127b608f631d" />
-  <img width="443" height="973" alt="Notifications Screen" src="https://github.com/user-attachments/assets/3a08d8b0-f06a-40fc-8e39-e8a48cd7a4e6" />
+<img width="443" height="973" alt="Browse Events Screen" src="https://github.com/user-attachments/assets/dbcf9cfc-4709-414c-9988-c7efeb721162" />
+<img width="443" height="973" alt="Notifications Screen" src="https://github.com/user-attachments/assets/deaddcc5-033d-42aa-9e25-277652387b72" /> 
 </p>
 
 ---
@@ -30,9 +30,11 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 > Displays user info, enrolled events, and settings like notification preferences and account deletion.
 
 <p align="center">
+<img width="443" height="973" alt="Profile Overview" src="https://github.com/user-attachments/assets/02da0146-3414-454f-a65e-7b2f84649a69" />
   <img width="443" height="973" alt="Profile Overview" src="https://github.com/user-attachments/assets/2a1ee86b-8940-4416-a310-3ba09609d324" />
   <img width="443" height="973" alt="Edit Profile Popup" src="https://github.com/user-attachments/assets/ac090245-4c24-4004-88e7-eae0db1bda03" />
   <img width="443" height="973" alt="Settings Screen" src="https://github.com/user-attachments/assets/8194fbaf-a210-4f4a-aef0-c9b2c5d005ea" />
+
 </p>
 
 ---
@@ -44,6 +46,8 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
   <img width="443" height="973" alt="Event Details - Registration Not Started" src="https://github.com/user-attachments/assets/522d2718-ca4e-4f7b-8b64-874e7f0625ca" />
   <img width="443" height="973" alt="Event Details - Active Registration" src="https://github.com/user-attachments/assets/88b5c4c7-fab4-4212-acfa-c073dc80bb6b" />
   <img width="443" height="973" alt="Event Details - Leave Waitlist" src="https://github.com/user-attachments/assets/5eebf0ad-219c-42a9-bf99-f2da9ef03950" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154117" src="https://github.com/user-attachments/assets/df5afd70-9605-44cb-af0a-17de891e62ec" />
+
 </p>
 
 ---
@@ -129,17 +133,22 @@ Below are the key screens designed for the **Event Lottery System App**, showcas
 ---
 
 ### Admin Events 
-> Displays all events with controls for managing event visibility and data exports.
+> Displays all events with controls for managing event visibility.
 
 <p align="center">
-  <img width="700" alt="Admin Events List" src="https://github.com/user-attachments/assets/0f5ba908-26d4-4c69-b2cb-a9d342cc146d" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154449" src="https://github.com/user-attachments/assets/038dc8cd-5243-44f6-87e1-21d0d744818e" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154535" src="https://github.com/user-attachments/assets/85c192f8-b81e-4ab1-8645-ac895b755165" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154614" src="https://github.com/user-attachments/assets/f6e70f44-bbff-4de5-a710-56f82beb1baf" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154518" src="https://github.com/user-attachments/assets/a1232fdd-2d27-4951-a26f-cbb88dcd90b3" />
 </p>
 
 ---
 
 ### Admin Events (Continuation)
-> Offers a compact view for quick event monitoring and analytics.
 
 <p align="center">
-  <img width="700" alt="Admin Events Alternate View" src="https://github.com/user-attachments/assets/305046a5-f2d4-481a-b5ca-525b5ece8f8b" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 160340" src="https://github.com/user-attachments/assets/08bae334-6916-4d2b-a078-1e052538b960" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154559" src="https://github.com/user-attachments/assets/2a58b923-9cb0-4829-8bb3-fe576cb352d9" />
+<img width="443" height="973" alt="Screenshot 2025-12-01 154732" src="https://github.com/user-attachments/assets/d9aa3cc5-58d9-49be-8907-e1ea7270f40f" />
+
 </p>
