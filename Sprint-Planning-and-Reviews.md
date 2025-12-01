@@ -78,9 +78,9 @@ Use this structure at the start of each sprint:
   - US 03.07.01 –   
     - Assigned to:  Nathan 
   - US 03.03.01 –   
-    - Assigned to:  N/A 
+    - Assigned to:  Iteqaan/Nathan 
   - US 03.06.01 –   
-    - Assigned to:  N/A
+    - Assigned to:  Iteqaan/Nathan
   - Update Wiki, UML -
     - Assigned to:  Kieran
   - Update CRC -
