@@ -25,7 +25,7 @@ The following user stories are derived from the initial project description. Eac
 | US 01.05.03 | As an entrant, I want to decline the invitation when chosen. | 3 | Low | Due by Nov 7th | User has the option of declining an invitation either in their profile page or their notifications page by clicking the button "Decline" | Done |
 | US 01.05.04 | As an entrant, I want to see how many entrants are on a waiting list. | 3 | Low | Due by Dec 1st | When browsing events or clicking event details, the number of people on the waitlist real time is displayed for that event. || Kieran |
 | US 01.05.05 | As an entrant, I want to view lottery criteria and fairness guidelines. | 5 | Medium | Due by Dec 1st | Lottery guidelines and rules can be found and clicked in the profile fragment || Kieran |
-| US 01.06.01 | As an entrant, I want to view event details via QR code. | 5 | Medium | Due by Dec 1st ||| Andy |
+| US 01.06.01 | As an entrant, I want to view event details via QR code. | 5 | Medium | Due by Dec 1st | When browsing events, you can press on three option buttons, which will prompt a bottom dialog to pop up where you can have an option to view the QR code bitmap || Andy |
 | US 01.06.02 | As an entrant, I want to sign up for events directly from event details. | 5 | Low | Due by Nov 7th | User is able to navigate to an events details by clicking "View Event" on an event from their scrollable list of events in the "Browse Events" section of the bottom NavBar | Done |
 | US 01.07.01 | As an entrant, I want to be identified by my device (no login). | 8 | High | Due by Dec 1st | Entrants are automatically signed into the app when they restart the app/device. Organizers/Admins have to sign in each time upon restarting app/device. || Iteqaan |
 
